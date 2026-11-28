@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Sab & Sweet · Em todas as vidas</title>
+<meta name="description" content="Um universo particular de Sab e Sweet.">
+<meta name="theme-color" content="#11091d">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Italianno&display=swap">
+<link rel="stylesheet" href="styles.css">
+<style>body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+</head>
+<body>
+<canvas id="sky" aria-hidden="true"></canvas>
+<canvas id="fx" aria-hidden="true"></canvas>
+
+<div id="intro" role="dialog" aria-modal="true" aria-label="Introdução">
+  <canvas id="introfx" aria-hidden="true"></canvas>
+  <div class="intro-card">
+    <div class="gothic" id="introFrame"><img src="assets/f3.webp" alt="Sab e Sweet abraçadas, sorrindo"></div>
+    <h1 id="introTitle"></h1>
+    <p class="script" id="introPhrase"></p>
+    <button class="btn mag" id="enter" type="button"></button>
+  </div>
+  <button class="link" id="skip" type="button">pular introdução</button>
+</div>
+
+<nav id="tools" aria-label="Atalhos">
+  <button class="tool mag" id="mode" type="button" aria-pressed="false" aria-label="Alternar iluminação celestial"><svg viewBox="0 0 24 24"><path d="M19 15.5A8 8 0 0 1 8.5 5a8 8 0 1 0 10.5 10.5Z"/><path d="m17 3 .9 2.6 2.6.9-2.6.9L17 10l-.9-2.6-2.6-.9 2.6-.9Z"/></svg></button>
+  <button class="tool mag" id="quick" type="button" aria-label="Tocar ou pausar música"><svg viewBox="0 0 24 24"><path d="M9 18V6l10-2v12"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="16.5" cy="16" r="2.5"/></svg></button>
+  <button class="tool mag" id="kiss" type="button" aria-label="Enviar um beijo"><svg viewBox="0 0 24 24"><path d="M2 12c3-2 5-6 7-6 1.5 0 2 1.3 3 1.3S13.500 6 15 6c2 0 4 4 7 6-3 4-6.500 6-10 6S5 16 2 12Z"/><path d="M3 12c4 1 6-.5 9-.5s5 1.500 9 .5"/></svg></button>
+</nav>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<main id="main">
+<section class="overture" id="prologo" aria-label="Prólogo">
+  <div class="overture-art" aria-hidden="true"></div><div class="orbital" aria-hidden="true"><i></i><i></i><i></i></div>
+  <div class="overture-copy"><span class="eyebrow">✧ &nbsp; UM UNIVERSO PARTICULAR &nbsp; ✧</span><h2>Sab <em>&amp;</em> Sweet</h2><p>Em todas as vidas, eu escolheria você.</p><a class="btn" href="#c1">Descobrir nossa história ↓</a></div>
+</section>
+<nav class="chapter-nav" aria-label="Capítulos"><a href="#c1">Universo</a><a href="#c3">Memórias</a><a href="#c4">História</a><a href="#c5">Cartas</a><a href="#c6">Estrelas</a><a href="#c7">Música</a><a href="#c8">Tempo</a></nav>
+<div class="reading-progress" aria-hidden="true"></div>
+<section class="ch" id="c1">
+  <header><span class="num">capítulo I</span><h2 class="words">Nosso universo</h2></header>
+  <div class="universe tilt-zone">
+    <i class="moon violet par" data-depth="-.12"></i><i class="moon gold par" data-depth=".16"></i>
+    <svg class="thread" viewBox="0 0 400 520" aria-hidden="true"><path class="draw" d="M120 150C330 150 40 330 280 370"/><circle class="spark" r="5"/></svg>
+    <figure class="medal sab par breathe" data-depth=".05"><img id="uSab" alt="Retrato de Sab"><figcaption>Sab</figcaption></figure>
+    <figure class="medal sweet par breathe" data-depth="-.06"><img id="uSweet" alt="Retrato de Sweet"><figcaption>Sweet</figcaption></figure>
+  </div>
+  <p class="lead words" id="uText"></p>
+</section>
+
+<svg class="morph" viewBox="0 0 100 100" aria-hidden="true"><path/></svg>
+
+<section class="ch" id="c2">
+  <header><span class="num">capítulo II</span><h2 class="words">Duas almas, um destino</h2></header>
+  <div id="souls">
+    <div class="stage">
+      <article class="soul sab"><div class="arch breathe"><img loading="lazy" alt="Sab"></div><h3></h3><em></em><p></p></article>
+      <article class="soul sweet"><div class="arch breathe"><img loading="lazy" alt="Sweet"></div><h3></h3><em></em><p></p></article>
+      <figure class="union"><div class="arch"><img loading="lazy" alt="Sab e Sweet juntas nas almofadas"></div><figcaption class="script"></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<svg class="morph" viewBox="0 0 100 100" aria-hidden="true"><path/></svg>
+
+<section class="ch" id="c3">
+  <header><span class="num">capítulo III</span><h2 class="words">Nossas memórias</h2><p class="hint">toque em uma foto para ampliar</p></header>
+  <div id="book"></div>
+</section>
+
+<section class="ch" id="c4">
+  <header><span class="num">capítulo IV</span><h2 class="words">Nossa história</h2></header>
+  <div id="time"><svg aria-hidden="true"><path class="a"/><path class="b"/></svg><ol></ol></div>
+  <article id="poem"></article>
+</section>
+
+<section class="ch" id="c5">
+  <header><span class="num">capítulo V</span><h2 class="words">Cartas para você</h2><p class="hint">rompa um selo</p></header>
+  <div id="envs"></div>
+</section>
+
+<section class="ch" id="c6">
+  <header><span class="num">capítulo VI</span><h2 class="words">Nossa constelação</h2><p class="hint">toque nas estrelas, uma de cada vez</p></header>
+  <div id="constel"><i class="moon violet" title="Sab"></i><i class="moon gold" title="Sweet"></i><svg viewBox="0 0 100 100" aria-hidden="true"></svg></div>
+  <p class="script say" id="starSay" aria-live="polite">o céu está esperando</p>
+  <p class="hint" id="starCount"></p>
+</section>
+
+<section class="ch" id="c7">
+  <header><span class="num">capítulo VII</span><h2 class="words">Nossa música</h2></header>
+  <div id="player">
+    <div class="deck"><div class="vinyl"><img id="cover" alt="Capa"></div><span class="needle"></span></div>
+    <h3 id="song"></h3><p id="artist" class="hint"></p>
+    <canvas id="viz" aria-hidden="true"></canvas>
+    <input type="range" id="seek" min="0" max="1000" value="0" aria-label="Progresso da música">
+    <div class="times"><span id="cur">0:00</span><span id="dur">0:00</span></div>
+    <div class="ctrls"><button class="tool" id="prev" type="button" aria-label="Anterior ou reiniciar">⏮︎</button><button class="tool big mag" id="play" type="button" aria-label="Tocar">▶︎</button><button class="tool" id="next" type="button" aria-label="Próxima ou reiniciar">⏭︎</button></div>
+    <label class="vol">volume <input type="range" id="vol" min="0" max="100" value="75"></label>
+    <ul id="list"></ul>
+  </div>
+</section>
+
+<section class="ch" id="c8">
+  <header><span class="num">capítulo VIII</span><h2 class="words">Nosso tempo juntas</h2></header>
+  <div id="counter"></div>
+  <p class="script" id="since"></p>
+  <button class="btn mag" id="declare" type="button">me diga algo bonito</button>
+  <p class="script say" id="declaration" aria-live="polite"></p>
+</section>
+
+<svg class="morph" viewBox="0 0 100 100" aria-hidden="true"><path/></svg>
+
+<section class="ch" id="c10">
+  <header><span class="num">capítulo IX · epílogo</span><h2 class="words">Em todas as vidas</h2></header>
+  <div class="finale"><canvas id="finalfx" aria-hidden="true"></canvas><div class="gothic breathe" id="finalFrame"><img loading="lazy" alt="Sab e Sweet abraçadas"></div></div>
+  <p class="quote words" id="quote"></p>
+  <button class="btn mag" id="again" type="button">viver de novo</button>
+  <p class="hint">existe um coração escondido por aqui… quem procura, encontra</p>
+</section>
+<footer class="love-footer"><span>✧</span><p>Sab &amp; Sweet</p><small>Um universo feito de nós duas.</small></footer>
+</main>
+
+<div id="modal" hidden role="dialog" aria-modal="true"><div class="veil"></div><div class="box"></div><button class="tool close" type="button" aria-label="Fechar">✕</button></div>
+<div id="cursor" aria-hidden="true"></div>
+<script src="js/config.js"></script>
+<script src="js/particles.js"></script>
+<script src="js/app.js"></script>
+<script src="js/edition.js"></script>
+</body>
+</html>
